@@ -1,0 +1,23 @@
+/* LOOK AND FEEL. Change fonts, colours and roundness here.
+   --brand and --accent are normally set in the admin (Storefront) and override these. */
+:root {
+  color-scheme: light dark;
+  --brand: #c8b4f0; --on-brand: #1d1530;
+  --accent: #e8412b; --on-accent: #ffffff;
+  --bg: light-dark(#ffffff, #17121f);
+  --ink: light-dark(#1d1530, #f3eefb);
+  --soft: light-dark(#5f5673, #b9aecb);
+  --line: light-dark(#ddd6e8, #3b3249);
+  --panel: light-dark(#f4f0fa, #221b2d);
+  --field: light-dark(#ffffff, #17121f);
+  --bad: light-dark(#b3200d, #ff9c8c);
+  --good: light-dark(#2e6b2a, #9bd38f);
+  --bar: light-dark(#6f4fd0, #a78bf0);
+  --hero: light-dark(var(--brand), oklch(from var(--brand) .33 min(c, .1) h));
+  --hero-ink: light-dark(var(--on-brand), #f3eefb);
+  --display: "Familjen Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+  --text: Figtree, "Avenir Next", "Segoe UI", sans-serif;
+  --r: 6px;
+}
+:root[data-theme=light] { color-scheme: light }
+:root[data-theme=dark] { color-scheme: dark }

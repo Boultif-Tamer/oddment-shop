@@ -1,0 +1,12 @@
+{
+  "name": "oddment-shop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch-path=server --watch-path=public/js/core.js --watch-path=public/js/defaults.js server/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  }
+}
